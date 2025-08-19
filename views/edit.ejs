@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Edit Post</title>
+</head>
+<body>
+  <h2>Edit your post</h2>
+  <p>Post ID: <%= post.id %></p>
+  <p>Username: @<%= post.username %></p>
+
+  <!-- ✅ FIXED FORM -->
+  <form action="/posts/<%= post.id %>?_method=PATCH" method="POST">
+    <textarea name="content" rows="5"><%= post.content %></textarea>
+    <br/>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

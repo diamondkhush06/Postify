@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Detail</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Quora Posts</h1>
+
+    <div class="posts-container">
+        <div class="post-card">
+            <h3>@<%= post.username %></h3>
+            <p><%= post.content %></p>
+            <p><small>Post ID: <%= post.id %></small></p>
+        </div>
+    </div>
+
+    <br/>
+    <a href="http://localhost:8080/posts">Back to all posts</a>
+</body>
+</html>
